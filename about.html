@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+            <div class="logo">BOOK<span style="color:#bb86fc">KEEPER</span></div>
+            
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="report.html">Inventory List</a>
+                <a href="add_book.html">Add Item</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <button id="logoutbtn" class="logout-btn">LOGOUT</button>
+    </header>
+
+    <main>
+        <h2>System Info</h2>
+        
+        <div class="login-card" style="width: 100%; max-width: 800px; margin: 0 auto; text-align: left;">
+            <h3 style="color:#bb86fc; margin-bottom: 15px;">Project Mission</h3>
+            <p style="color:#ccc; line-height: 1.6;">
+                This system is engineered to streamline book inventory management using a secure RESTful API architecture. It demonstrates full CRUD capabilities within a multi-user environment.
+            </p>
+            
+            <hr style="border: 1px solid #333; margin: 20px 0;">
+
+            <h3 style="color:#03dac6; margin-bottom: 15px;">Tech Stack</h3>
+            <ul style="color:#ccc; line-height: 1.8;">
+                <li>⚡ <strong>Frontend:</strong> Dark UI, Vanilla JS (Fetch API)</li>
+                <li>⚙️ <strong>Backend:</strong> PHP (REST API)</li>
+                <li>🗄️ <strong>Database:</strong> MySQL</li>
+            </ul>
+
+            <div style="margin-top: 30px; font-size: 0.9em; color: #777;">
+                Developed by: <strong>[Nama Kawan Awak]</strong>
+            </div>
+        </div>
+    </main>
+
+    <div id="customModalOverlay" class="modal-overlay">
+        <div id="customModal" class="modal-box">
+            <h3 id="customModalTitle">Alert</h3> 
+            <p id="customModalMessage"></p>
+            <div class="modal-footer">
+                <button id="customModalSecondaryBtn" class="btn btn-secondary">Cancel</button>
+                <button id="customModalPrimaryBtn" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

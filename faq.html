@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ | Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Tambahan Khas untuk FAQ Kawan */
+        .faq-item-js { background: #1f1f1f; border: 1px solid #333; margin-bottom: 15px; border-radius: 8px; overflow: hidden; }
+        .faq-question { padding: 20px; cursor: pointer; display: flex; justify-content: space-between; color: #bb86fc; font-weight: bold; }
+        .faq-question:hover { background: #2c2c2c; }
+        .faq-answer { max-height: 0; overflow: hidden; transition: 0.3s; padding: 0 20px; color: #ccc; }
+        .faq-item-js.active .faq-answer { max-height: 200px; padding-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+            <div class="logo">BOOK<span style="color:#bb86fc">KEEPER</span></div>
+            
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="report.html">Inventory List</a>
+                <a href="add_book.html">Add Item</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <button id="logoutbtn" class="logout-btn">LOGOUT</button>
+    </header>
+
+    <main>
+        <h2>❓ Help Center</h2>
+
+        <div class="faq-container" style="max-width: 800px; margin: 0 auto;">
+            
+            <div class="faq-item-js">
+                <div class="faq-question">How do I delete a book? <span>+</span></div>
+                <div class="faq-answer"><p>Navigate to the "Inventory List" page. You will find a red Delete button next to each item.</p></div>
+            </div>
+
+            <div class="faq-item-js">
+                <div class="faq-question">Is my data secure? <span>+</span></div>
+                <div class="faq-answer"><p>Yes. Each user has a private dashboard. You cannot see other users' books.</p></div>
+            </div>
+
+            <div class="faq-item-js">
+                <div class="faq-question">What does 'Low Stock' mean? <span>+</span></div>
+                <div class="faq-answer"><p>The system automatically flags any book title with less than 5 units remaining on your Dashboard.</p></div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="customModalOverlay" class="modal-overlay">
+        <div id="customModal" class="modal-box">
+            <h3 id="customModalTitle">Alert</h3> 
+            <p id="customModalMessage"></p>
+            <div class="modal-footer">
+                <button id="customModalSecondaryBtn" class="btn btn-secondary">Cancel</button>
+                <button id="customModalPrimaryBtn" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/faq.js"></script>
+</body>
+</html>

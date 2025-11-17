@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Book | Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="login-body" style="height: auto; min-height: 100vh; align-items: start; padding-top: 0;">
+
+    <header>
+            <div class="logo">BOOK<span style="color:#bb86fc">KEEPER</span></div>
+            
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="report.html">Inventory List</a>
+                <a href="add_book.html">Add Item</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <button id="logoutbtn" class="logout-btn">LOGOUT</button>
+    </header>
+
+    <main style="width: 100%; display: flex; justify-content: center; padding-top: 50px;">
+        
+        <div class="login-card" style="width: 500px;">
+            <h2 style="color: #03dac6;">➕ New Inventory Item</h2>
+            
+            <form id="add-book-form">
+                
+                <label>BOOK TITLE</label>
+                <input type="text" id="title" name="title" required>
+
+                <label>AUTHOR</label>
+                <input type="text" id="author" name="author" required>
+
+                <label>CATEGORY</label>
+                <input type="text" id="category" name="category" required>
+
+                <div style="display: flex; gap: 15px;">
+                    <div style="flex: 1;">
+                        <label>PRICE (RM)</label>
+                        <input type="number" id="price" name="price" step="0.01" required style="width: 100%;">
+                    </div>
+                    <div style="flex: 1;">
+                        <label>STOCK QTY</label>
+                        <input type="number" id="stock" name="stock" required style="width: 100%;">
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-button" style="background-color: #03dac6; color: black;">SAVE ITEM</button>
+                
+                <p id="form-status-message" style="text-align:center; margin-top:15px; color: #bb86fc;"></p>
+            </form>
+        </div>
+
+    </main>
+
+    <div id="customModalOverlay" class="modal-overlay">
+        <div id="customModal" class="modal-box">
+            <h3 id="customModalTitle">Alert</h3> 
+            <p id="customModalMessage"></p>
+            <div class="modal-footer">
+                <button id="customModalSecondaryBtn" class="btn btn-secondary">Cancel</button>
+                <button id="customModalPrimaryBtn" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/add_book.js"></script>
+</body>
+</html>

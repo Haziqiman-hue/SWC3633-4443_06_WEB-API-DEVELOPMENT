@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+        <h2 style="margin-bottom: 10px;">🚀 New Account</h2>
+        <p class="subtitle" style="text-align: center; color: #aaa; margin-bottom: 30px;">Join the inventory management system</p>
+        
+        <form id="register-form">
+            <input type="text" id="username" name="username" placeholder="Username" required>
+            <input type="email" id="email" name="email" placeholder="Email Address" required>
+            <input type="password" id="password" name="password" placeholder="Password" required>
+            
+            <button type="submit" id="register-button">CREATE ACCOUNT</button>
+            
+            <p style="text-align:center; margin-top:15px; font-size:14px;">
+                Already have an account? <a href="login.html" style="color:#03dac6;">Login here</a>
+            </p>
+        </form>
+    </div>
+
+    <div id="customModalOverlay" class="modal-overlay">
+        <div id="customModal" class="modal-box">
+            <h3 id="customModalTitle">Notification</h3> 
+            <p id="customModalMessage"></p>
+            <div class="modal-footer">
+                <button id="customModalSecondaryBtn" class="btn btn-secondary">Cancel</button>
+                <button id="customModalPrimaryBtn" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

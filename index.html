@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+     <header>
+            <div class="logo">📘 BOOK<span style="color:#bb86fc">KEEPER</span></div>
+            
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="report.html">Inventory List</a>
+                <a href="add_book.html">Add Item</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+        </div>
+
+        <button id="logoutbtn" class="logout-btn">LOGOUT</button>
+    </header>
+
+    <main>
+        <h2>Welcome back, <span id="username-display" style="color:#03dac6">...</span></h2>
+
+        <div class="dashboard-actions">
+            <a href="add_book.html" class="btn-action">
+                <span>+</span> New Book
+            </a>
+            <a href="report.html" class="btn-action" style="background:#03dac6">
+                <span>📂</span> Full Report
+            </a>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h4>Total Titles</h4>
+                <p id="total-books">0</p>
+            </div>
+            <div class="stat-card">
+                <h4>Total Stock</h4>
+                <p id="total-stock">0</p>
+            </div>
+            <div class="stat-card">
+                <h4>Asset Value</h4>
+                <p id="total-value">RM 0.00</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 50px; color:#03dac6">Low Stock Alert</h3>
+        <table id="lowStockTable">
+            <thead>
+                <tr>
+                    <th>Book Title</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="low-stock-body">
+                <tr><td colspan="3" style="text-align:center">Loading...</td></tr>
+            </tbody>
+        </table>
+    </main>
+
+    <div id="customModalOverlay" class="modal-overlay">
+        <div id="customModal" class="modal-box">
+            <h3 id="customModalTitle">Alert</h3> 
+            <p id="customModalMessage"></p>
+            <div class="modal-footer">
+                <button id="customModalSecondaryBtn" class="btn btn-secondary">Cancel</button>
+                <button id="customModalPrimaryBtn" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
